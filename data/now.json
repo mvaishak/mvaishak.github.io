@@ -2,27 +2,27 @@
   "film": {
     "recentlyWatched": [
       {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+        "title": "Deathtrap",
+        "year": 1982,
+        "rating": 5
+      },
+      {
+        "title": "Baththa",
         "year": 2026,
         "rating": 4
       },
       {
-        "title": "Verity",
-        "year": 2026,
-        "rating": 1
-      },
-      {
-        "title": "Godzilla Minus Zero",
-        "year": 2026,
-        "rating": 3
-      },
-      {
-        "title": "Godzilla Minus One",
-        "year": 2023,
+        "title": "Talaash",
+        "year": 2012,
         "rating": 4
       },
       {
-        "title": "Wild Horse Nine",
+        "title": "Club Kid",
+        "year": 2026,
+        "rating": 4
+      },
+      {
+        "title": "Dorothy",
         "year": 2026,
         "rating": 4
       }
@@ -44,12 +44,12 @@
   },
   "music": {
     "recentArtists": [
-      "Curtain Blue",
-      "Jigitz",
+      "Aksomaniac",
+      "Samad Khan",
+      "Fred again..",
       "hemang",
-      "Latin mafia",
-      "Justin Bieber",
-      "ADÉLA"
+      "Curtain Blue",
+      "Latin mafia"
     ],
     "lastfm": "https://www.last.fm/user/m_vaishak"
   },
