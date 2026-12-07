@@ -2,29 +2,29 @@
   "film": {
     "recentlyWatched": [
       {
+        "title": "Deep Cover",
+        "year": 1992,
+        "rating": 3
+      },
+      {
+        "title": "Willy Wonka & the Chocolate Factory",
+        "year": 1971,
+        "rating": 4
+      },
+      {
+        "title": "Devil in a Blue Dress",
+        "year": 1995,
+        "rating": 4
+      },
+      {
+        "title": "Modern Romance",
+        "year": 1981,
+        "rating": 3
+      },
+      {
         "title": "Deathtrap",
         "year": 1982,
         "rating": 5
-      },
-      {
-        "title": "Baththa",
-        "year": 2026,
-        "rating": 4
-      },
-      {
-        "title": "Talaash",
-        "year": 2012,
-        "rating": 4
-      },
-      {
-        "title": "Club Kid",
-        "year": 2026,
-        "rating": 4
-      },
-      {
-        "title": "Dorothy",
-        "year": 2026,
-        "rating": 4
       }
     ],
     "letterboxd": "https://letterboxd.com/vaishakmelon/"
@@ -47,9 +47,9 @@
       "Aksomaniac",
       "Samad Khan",
       "Fred again..",
-      "hemang",
-      "Curtain Blue",
-      "Latin mafia"
+      "Dpat",
+      "BUNT.",
+      "Curtain Blue"
     ],
     "lastfm": "https://www.last.fm/user/m_vaishak"
   },
