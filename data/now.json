@@ -2,6 +2,16 @@
   "film": {
     "recentlyWatched": [
       {
+        "title": "Scene",
+        "year": 2026,
+        "rating": 3
+      },
+      {
+        "title": "Sleuth",
+        "year": 1972,
+        "rating": 4
+      },
+      {
         "title": "Deep Cover",
         "year": 1992,
         "rating": 3
@@ -15,16 +25,6 @@
         "title": "Devil in a Blue Dress",
         "year": 1995,
         "rating": 4
-      },
-      {
-        "title": "Modern Romance",
-        "year": 1981,
-        "rating": 3
-      },
-      {
-        "title": "Deathtrap",
-        "year": 1982,
-        "rating": 5
       }
     ],
     "letterboxd": "https://letterboxd.com/vaishakmelon/"
@@ -45,11 +45,11 @@
   "music": {
     "recentArtists": [
       "Aksomaniac",
-      "Samad Khan",
-      "Fred again..",
-      "Dpat",
       "BUNT.",
-      "Curtain Blue"
+      "Dpat",
+      "Fred again..",
+      "me n ü",
+      "Charli xcx"
     ],
     "lastfm": "https://www.last.fm/user/m_vaishak"
   },
